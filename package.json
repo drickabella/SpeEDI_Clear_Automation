@@ -1,0 +1,30 @@
+{
+  "name": "speedi_clear",
+  "version": "1.0.0",
+  "description": "Playwright test automation for SpeEDI Clear (UAT)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drickabella/SpeEDI_Clear_Automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/drickabella/SpeEDI_Clear_Automation/issues"
+  },
+  "homepage": "https://github.com/drickabella/SpeEDI_Clear_Automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.0",
+    "dotenv": "^17.4.2"
+  }
+}

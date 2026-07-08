@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:clearuat.speedisoftware.com)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node _debug.cjs)",
+      "Bash(node _debug2.cjs)",
+      "Bash(rm -rf test-results playwright-report playwright/.auth)",
+      "Bash(npx playwright *)"
+    ]
+  }
+}
